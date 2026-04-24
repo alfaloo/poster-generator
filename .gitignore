@@ -1,2 +1,4 @@
 .claude
 .ralph
+/output
+node_modules
