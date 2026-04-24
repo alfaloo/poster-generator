@@ -1,0 +1,21 @@
+{
+  "name": "poster-generator",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "generate": "node generate.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "culori": "latest",
+    "pdfkit": "latest",
+    "qrcode": "latest",
+    "sharp": "latest",
+    "skia-canvas": "latest",
+    "zod": "^3.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
