@@ -1,0 +1,77 @@
+{
+  "title": "REQUIRED",
+  "subtitle": "",
+
+  "dimensions": "A4",
+  "orientation": "portrait",
+
+  "colourPalette": "midnight",
+  "_colourPaletteOptions": "Named palettes: midnight, terracotta, neon, coral, sage, monochrome. A custom object with five hex-code fields (primary, secondary, accent, background, text) is also accepted.",
+
+  "text1": "",
+  "text2": "",
+  "text3": "",
+  "text4": "",
+  "text5": "",
+
+  "paragraph1": "",
+  "paragraph2": "",
+  "paragraph3": "",
+  "paragraph4": "",
+  "paragraph5": "",
+
+  "heroImage": {
+    "src": "",
+    "alt": "",
+    "fit": ""
+  },
+  "heroImageCaption": "",
+
+  "subImage1": {
+    "src": "",
+    "alt": "",
+    "fit": ""
+  },
+  "subImageCaption1": "",
+
+  "subImage2": {
+    "src": "",
+    "alt": "",
+    "fit": ""
+  },
+  "subImageCaption2": "",
+
+  "subImage3": {
+    "src": "",
+    "alt": "",
+    "fit": ""
+  },
+  "subImageCaption3": "",
+
+  "subImage4": {
+    "src": "",
+    "alt": "",
+    "fit": ""
+  },
+  "subImageCaption4": "",
+
+  "subImage5": {
+    "src": "",
+    "alt": "",
+    "fit": ""
+  },
+  "subImageCaption5": "",
+
+  "contactDetails": {
+    "name": "",
+    "phone": "",
+    "email": "",
+    "organisation": "",
+    "address": ""
+  },
+
+  "link": "",
+  "date": "",
+  "location": "",
+  "tags": []
+}
