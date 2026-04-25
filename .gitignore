@@ -1,2 +1,6 @@
 .claude
 .ralph
+assets/*
+data/*
+output/*
+node_modules
