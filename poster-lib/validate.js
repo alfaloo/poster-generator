@@ -1,5 +1,17 @@
+function stripEmptyStrings(value) {
+  if (Array.isArray(value)) return value.map(stripEmptyStrings)
+  if (value !== null && typeof value === 'object') {
+    return Object.fromEntries(
+      Object.entries(value)
+        .filter(([, v]) => v !== '')
+        .map(([k, v]) => [k, stripEmptyStrings(v)])
+    )
+  }
+  return value
+}
+
 export function validate(data, schema) {
-  const result = schema.safeParse(data)
+  const result = schema.safeParse(stripEmptyStrings(data))
   if (result.success) {
     return result.data
   }

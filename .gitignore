@@ -1,4 +1,6 @@
 .claude
 .ralph
-/output
+assets/*
+data/*
+output/*
 node_modules

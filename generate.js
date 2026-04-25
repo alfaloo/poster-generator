@@ -113,7 +113,7 @@ if (format === 'pdf') {
 }
 
 try {
-  await canvas.saveAs(outputPath, saveOpts)
+  await canvas.toFile(outputPath, saveOpts)
 } catch (err) {
   console.error(`Error saving output: ${err.message}`)
   process.exit(1)

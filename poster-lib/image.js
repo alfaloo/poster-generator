@@ -1,6 +1,7 @@
 import sharp from 'sharp'
 import path from 'path'
 import { fileURLToPath } from 'url'
+import { ImageData } from 'skia-canvas'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ASSETS_DIR = path.resolve(__dirname, '..', 'assets')
